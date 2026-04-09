@@ -64,4 +64,5 @@ namespace WpfApp1.Pages
             MainWindow.Instance.NavigateTo(new MainPage());
         }
     }
+
 }
