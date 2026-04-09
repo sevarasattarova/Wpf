@@ -1,0 +1,41 @@
+﻿<Page x:Class="WpfApp1.Pages.BookingPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      mc:Ignorable="d" 
+      Title="BookingPage">
+
+    <Grid Background="#F0F0F0">
+        <Border Width="400" Background="White" CornerRadius="10"
+                HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" ShadowDepth="2"/>
+            </Border.Effect>
+
+            <StackPanel Margin="25">
+                <TextBlock Text="Оформление билета" FontSize="22" FontWeight="Bold" 
+                           HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <Border Background="#F8F9FA" Padding="15" CornerRadius="8" Margin="0,0,0,15">
+                    <StackPanel>
+                        <TextBlock x:Name="MovieText" FontWeight="Bold" FontSize="14" TextWrapping="Wrap"/>
+                        <TextBlock x:Name="HallText" Margin="0,5,0,0"/>
+                        <TextBlock x:Name="DateTimeText" Margin="0,3,0,0"/>
+                        <TextBlock x:Name="SeatText" Margin="0,3,0,0" FontWeight="Bold"/>
+                        <TextBlock x:Name="PriceText" Margin="0,10,0,0" FontSize="18" FontWeight="Bold" Foreground="#E74C3C"/>
+                    </StackPanel>
+                </Border>
+
+                <Button x:Name="ConfirmButton" Content="Подтвердить" Height="45"
+                        Background="#27AE60" Foreground="White" FontSize="16"
+                        Click="ConfirmButton_Click" Margin="0,0,0,10"/>
+
+                <Button x:Name="CancelButton" Content="Назад" Height="35"
+                        Background="#7F8C8D" Foreground="White"
+                        Click="CancelButton_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
